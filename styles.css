@@ -1,0 +1,70 @@
+body {
+    background-color: #dad3d3;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.header {
+    text-align: center;
+}
+
+
+.avatar {
+    width: 300px;
+    height: 300px;
+}
+
+.header__title {
+    font-size: 28px;
+}
+.header__subtitle {
+    color: rgb(100, 161, 211);
+}
+
+main {
+ border: 1px solid darkgray;
+ text-align: center;
+}
+
+.skils ol {
+    list-style: none;
+}
+
+.separator {
+    width: 50%;
+    height: 3px;
+    background-color: rebeccapurple;
+}
+
+.video {
+    width: 50%;
+    height: 300px;
+}
+
+.ed__table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.ed__table th,
+.ed__table td {
+    border: 1px solid black;
+    padding: 10px;
+}
+.quote {
+    font-size: 32px;
+}
+.form {
+    width: 600px;
+    margin: 0 auto;
+}
+.form input {
+    width: 100%;
+}
+.form__sumbit {
+    display: block;
+}
+footer {
+    height: 100px;
+    text-align: center;
+    background-color: rgb(175, 175, 170);
+}
